@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AthenaSec – Open-source security for your code</title>
+  <meta name="description" content="AthenaSec is a free, open-source security tool that reduces alert fatigue from the security team by taking authorized actions" />
+  <link rel="icon" href="assets/logo_black.jpg" />
+  <!-- Optional font. Remove these 3 lines to work fully offline (falls back to Helvetica/Arial). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" aria-hidden="true">
+    <svg width="30" height="30" viewBox="0 0 22 22"><path d="M3 2l15 7.2-6.4 2.1-2.4 6.5z" fill="#d97757" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg>
+  </div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a class="brand" href="#top">
+      <img class="brand-logo" src="assets/logo_white.png" width="26" height="26" alt="" />
+      <span>AthenaSec</span>
+    </a>
+
+    <nav class="tabs" aria-label="Primary">
+      <a href="#top">Overview<i class="h tl"></i><i class="h tr"></i><i class="h bl"></i><i class="h br"></i></a>
+      <a href="#features">Features<i class="h tl"></i><i class="h tr"></i><i class="h bl"></i><i class="h br"></i></a>
+      <a href="#how">How it works!<i class="h tl"></i><i class="h tr"></i><i class="h bl"></i><i class="h br"></i></a>
+      <a href="#tech">Technologies<i class="h tl"></i><i class="h tr"></i><i class="h bl"></i><i class="h br"></i></a>
+      <a href="#about">About<i class="h tl"></i><i class="h tr"></i><i class="h bl"></i><i class="h br"></i></a>
+      <!--<a href="#open">Open source<i class="h tl"></i><i class="h tr"></i><i class="h bl"></i><i class="h br"></i></a>-->
+    </nav>
+
+    <a class="btn btn-light btn-sm" data-github href="https://github.com/ahmadhalawanii/AthenaSec" target="_blank" rel="noopener">
+      GitHub
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3H3v10h10v-3M9 2h5v5M14 2L7.5 8.5"/></svg>
+    </a>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <h1>Smarter Security<br />With a Faster Response</h1>
+        <p>AthenaSec is an open-source security monitoring and incidence response platform that utilizes agentic Artificial Intelligence (AI) to support security analysts as well as decision making and responding to potential security threats.</p>
+      </div>
+
+      <div class="panel" aria-hidden="true"><span class="rock r1"></span><span class="rock r2"></span><span class="rock r3"></span></div>
+
+      <svg class="wordmark" viewBox="0 0 1000 190" aria-hidden="true">
+        <defs><linearGradient id="wm" x1="0" y1="0" x2="0" y2="1"><stop offset=".35" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/></linearGradient></defs>
+        <!-- textLength stretches the word to span the full width of the page -->
+        <text x="10" y="175" textLength="980" lengthAdjust="spacingAndGlyphs" fill="url(#wm)">AthenaSec</text>
+      </svg>
+
+      <div class="hero-actions">
+          <a class="btn btn-light" data-github href="https://github.com/ahmadhalawanii/AthenaSec" target="_blank" rel="noopener">
+            View on GitHub
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3H3v10h10v-3M9 2h5v5M14 2L7.5 8.5"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#how">See how it works</a>
+        </div>
+
+      <!-- Object with blue selection outline (the "selected element" from the reference) -->
+      <div class="object">
+        <div class="selbox">
+          <i class="h tl"></i><i class="h tr"></i><i class="h bl"></i><i class="h br"></i>
+          <img class="athena" src="assets/logo_white.png" alt="AthenaSec logo" />
+        </div>
+        <span class="pill">AthenaSec</span>
+      </div>
+
+      <!-- Terminal mock -->
+      <div class="terminal" role="img" aria-label="Terminal showing AthenaSec">
+        <div class="t-bar"><i class="d r"></i><i class="d y"></i><i class="d g"></i><span>user@AthenaSec</span></div>
+        <div class="t-body">
+          <p class="cmd">&gt;$ git clone https://github.com/AthenaSec.git</p>
+          <p class="log">Cloning into 'AthenaSec'...</p>
+          <p class="cmd">&gt;$ cd athenasec/</p>
+          <p class="log">documents/     platfrom/     scripts/</p>
+          <p class="cmd">&gt;$ ./scripts/install.sh</p>
+          <p class="log live">[AthenaSec] Starting Installation...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES (scroll carousel) ============ -->
+    <section class="features-scroll" id="features">
+      <div class="carousel-stage">
+        <!-- COMMAND-LINE BACKGROUND: comment out the next line to remove it -->
+        <canvas class="cmd-bg" aria-hidden="true"></canvas>
+
+        <div class="carousel">
+          <article class="fcard">
+            <span class="fnum">01</span>
+            <div><h3>Threat Detection</h3><p>Collect and analyze security events to identify potentially suspicious activity.</p></div>
+          </article>
+          <article class="fcard">
+            <span class="fnum">02</span>
+            <div><h3>Machine Learning</h3><p>Use ML-based classification to support the analysis and prioritization of security events.</p></div>
+          </article>
+          <article class="fcard">
+            <span class="fnum">03</span>
+            <div><h3>Threat Intelligence</h3><p>Integrate external threat intelligence through MISP to provide additional context during security investigations.</p></div>
+          </article>
+          <article class="fcard">
+            <span class="fnum">04</span>
+            <div><h3>AI-Assisted Investigation</h3><p>Leverage AI-powered workflows to interpret security findings, analyze potential threats, and take actions as well as support investigations.</p></div>
+          </article>
+          <article class="fcard">
+            <span class="fnum">05</span>
+            <div><h3>Controlled Response</h3><p>Support security response decisions through policy checks, authorization, and case creation when policy or failure outcomes require them.</p></div>
+          </article>
+          <article class="fcard">
+            <span class="fnum">06</span>
+            <div><h3>Security Dashboard</h3><p>View security findings, investigation results, and relevant information through a centralized interface.</p></div>
+          </article>
+        </div>
+
+        <div class="carousel-caption">
+          <h2>One tool, in one platform, for threat detection</h2>
+          <div class="dots"></div>
+          <!--<p class="hint">Scroll to explore</p>-->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section" id="how">
+      <!-- COMMAND-LINE BACKGROUND: comment out the next line to remove it -->
+      <canvas class="cmd-bg" aria-hidden="true"></canvas>
+      <h2>Our Pipeline</h2>
+      <ol class="steps">
+        <li>
+          <h3>Collecting Security Events</h3>
+          <pre><code>Wazuh provides security event collection and monitoring capabilities.</code></pre>
+        </li>
+        <li>
+          <h3>Analyze Potential Threats</h3>
+          <pre><code>Machine learning and threat intelligence help classify and contextualize suspicious activity.</code></pre>
+        </li>
+        <li>
+          <h3>Investigate with AI</h3>
+          <pre><code>AI-assisted workflows help interpret evidence and support investigation.</code></pre>
+        </li>
+        <li>
+          <h3>Evaluate Response Actions</h3>
+          <pre><code>Policies, authorization checks, and approval workflows help govern response decisions.</code></pre>
+        </li>
+        <li>
+          <h3>Review Security Findings</h3>
+          <pre><code>The interface brings investigation information together for review and follow-up.</code></pre>
+        </li>
+      </ol>
+      
+    </section>
+
+    <!-- ============ TECHNOLOGIES ============ -->
+    <section class="section" id="tech">
+      <h2>Technologies Behind AthenaSec</h2>
+      <!-- Placeholder tools and logos: edit names here, swap files in assets/logos/.
+           --x / --y = position, --size = circle size (on desktop). -->
+      <ul class="tech-grid">
+        <li style="--x:-20%; --y:10px; --size:230px">
+          <div class="logo"><img src="assets/logos/wazuh.svg" alt="" /></div>
+          <span>Wazuh</span>
+        </li>
+        <li style="--x:12%; --y:90px; --size:200px">
+          <div class="logo"><img src="assets/logos/misp.png" alt="" /></div>
+          <span>MISP</span>
+        </li>
+        <li style="--x:38%; --y:0px; --size:250px">
+          <div class="logo"><img src="assets/logos/Ollama.svg" alt="" /></div>
+          <span>Ollama</span>
+        </li>
+        <li style="--x:72%; --y:60px; --size:210px">
+          <div class="logo"><img src="assets/logos/Langgraph.svg" alt="" /></div>
+          <span>LangGraph</span>
+        </li>
+        <li style="--x:100%; --y:0px; --size:200px">
+          <div class="logo"><img src="assets/logos/linux.svg" alt="" /></div>
+          <span>Linux</span>
+        </li>
+        <li style="--x:-3%; --y:330px; --size:250px">
+          <div class="logo"><img src="assets/logos/Postgresql.svg" alt="" /></div>
+          <span>PostgreSQL</span>
+        </li>
+        <li style="--x:28%; --y:300px; --size:205px">
+          <div class="logo"><img src="assets/logos/cortex.png" alt="" /></div>
+          <span>Cortex</span>
+        </li>
+        <li style="--x:56%; --y:330px; --size:235px">
+          <div class="logo"><img src="assets/logos/python.svg" alt="" /></div>
+          <span>Python</span>
+        </li>
+        <li style="--x:90%; --y:250px; --size:220px">
+          <div class="logo"><img src="assets/logos/reactjs.svg" alt="" /></div>
+          <span>React</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <h2>About AthenaSec</h2>
+      <div class="about-body">
+        <p>AthenaSec is named after the Greek goddess of wisdom and defence. Our aim is that good security should be available to every team, not only the ones with a security department.</p>
+        <p>The project is open-source and maintained in a public Github Repository. Anyone can read how it works, suggest changes, and help improve it. </p>
+      </div>
+    </section>
+
+    <!-- ============ OPEN SOURCE ============ -->
+    <section class="open" id="open">
+      <div class="open-inner">
+        <h2>Free, open-source, and built for public.</h2>
+        <p>Explore AthenaSec on GitHub, review the source code, and get started with installing our solution.</p>
+        <div class="clone">
+          <code data-clone>git clone https://github.com/ahmadhalawanii/AthenaSec</code>
+          <button type="button" class="copy" data-copy>Copy</button>
+        </div>
+        <a class="btn btn-light" data-github href="https://github.com/ahmadhalawanii/AthenaSec" target="_blank" rel="noopener">
+          Go to the GitHub repository
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3H3v10h10v-3M9 2h5v5M14 2L7.5 8.5"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>2026 AthenaSec. open-source cybersecurity project.</span>
+    <a>University of Wollongong Dubai</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/carousel.js"></script>
+  <script src="js/cmd-bg.js"></script>   <!-- command-line background; comment out with the canvas lines to remove -->
+</body>
+</html>
