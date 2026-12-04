@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Get in Touch – AthenaSec</title>
+  <meta name="description" content="Meet the AthenaSec team and find out how to contact us." />
+  <link rel="icon" href="assets/logo_black.jpg" />
+  <!-- Optional font. Remove these 3 lines to work fully offline (falls back to Helvetica/Arial). -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" aria-hidden="true">
+    <svg width="30" height="30" viewBox="0 0 22 22"><path d="M3 2l15 7.2-6.4 2.1-2.4 6.5z" fill="#d97757" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg>
+  </div>
+
+  <!-- ============ NAV (same as the home page, links point back to it) ============ -->
+  <header class="nav">
+    <a class="brand" href="index.html#top">
+      <img class="brand-logo" src="assets/logo_white.png" width="26" height="26" alt="" />
+      <span>AthenaSec</span>
+    </a>
+
+    <nav class="tabs" aria-label="Primary">
+      <a href="index.html#top">Overview<i class="h tl"></i><i class="h tr"></i><i class="h bl"></i><i class="h br"></i></a>
+      <a href="index.html#features">Features<i class="h tl"></i><i class="h tr"></i><i class="h bl"></i><i class="h br"></i></a>
+      <a href="index.html#how">How it works!<i class="h tl"></i><i class="h tr"></i><i class="h bl"></i><i class="h br"></i></a>
+      <a href="index.html#tech">Technologies<i class="h tl"></i><i class="h tr"></i><i class="h bl"></i><i class="h br"></i></a>
+      <a href="index.html#about">About<i class="h tl"></i><i class="h tr"></i><i class="h bl"></i><i class="h br"></i></a>
+      <a href="team.html" aria-current="true">Get in Touch<i class="h tl"></i><i class="h tr"></i><i class="h bl"></i><i class="h br"></i></a>
+    </nav>
+
+    <a class="btn btn-light btn-sm" data-github href="https://github.com/AthenaSecAI/AthenaSec" target="_blank" rel="noopener">
+      GitHub
+      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3H3v10h10v-3M9 2h5v5M14 2L7.5 8.5"/></svg>
+    </a>
+  </header>
+
+  <main class="team-main">
+
+    <!-- ============ TEAM: heading + group photo ============ -->
+    <section class="team-hero" id="team">
+      <!-- COMMAND-LINE BACKGROUND (bright, fades out going down): comment out the next line to remove it -->
+      <canvas class="cmd-bg" data-strength="strong" aria-hidden="true"></canvas>
+
+      <h1>Meet the Team</h1>
+
+      <!-- GROUP PHOTO: save your photo as assets/groupPicture.jpg. Until it is there, the grey placeholder shows. -->
+      <figure class="team-photo" style="margin-bottom:0">
+        <span>Team photo placeholder</span>
+        <img src="assets/groupPicture.jpg" alt="The AthenaSec team" onerror="this.remove()" />
+      </figure>
+    </section>
+
+    <!-- ============ TEAM: story box ============ -->
+    <section class="team-story">
+      <!-- Soft patches of command text beside the box: comment out these two lines to remove them -->
+      <canvas class="cmd-bg spot spot-a" data-strength="spot" aria-hidden="true"></canvas>
+      <canvas class="cmd-bg spot spot-b" data-strength="spot" aria-hidden="true"></canvas>
+
+      <div class="story-box">
+        <p>We are a team of six people with different background coming together to make a project happen and to provide a solution to a problem that can help many. This project started as an idea but for the past six or so months we have put in the work, and put in the hours to showcase our solution to you now. There has been bumps along the way but we saw them as a challenge to be fixed and we did.</p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT US ============ -->
+    <section class="open contact" id="contact">
+      <div class="contact-inner">
+        <h2>Contact Us</h2>
+        <div class="contact-text">
+          <p>Hello! We are located in Dubai, United Arab Emirates. Feel free to use the contact information below to reach out to us and shoot us an email.</p>
+          <p class="contact-info">
+            Email us at: <a href="mailto:athenasec.ai@gmail.com">athenasec.ai@gmail.com</a><br />
+            Phone number: <a href="tel:+971561832639">+971561832639</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-left">
+      <span>2026 AthenaSec. open-source cybersecurity project.</span>
+      <a href="#contact">Contact Us</a>
+    </div>
+    <a>University of Wollongong Dubai</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/cmd-bg.js"></script>
+</body>
+</html>
